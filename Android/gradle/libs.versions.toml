@@ -1,5 +1,5 @@
 [versions]
-androidGradlePlugin = "9.5.2"
+androidGradlePlugin = "9.5.3"
 junit = "4.13.2"
 
 [libraries]
